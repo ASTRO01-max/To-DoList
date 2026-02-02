@@ -224,6 +224,10 @@ input[type="checkbox"] {
     font-weight: 700;
 }
 
+.todo-checkbox {
+    accent-color: red;
+}
+
 .empty-state {
     display: none;
     flex-direction: column;

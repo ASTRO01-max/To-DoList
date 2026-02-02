@@ -31,7 +31,6 @@ input.addEventListener("input", () => {
 
 
 form.addEventListener('submit', (e) => {
-    // yangilanishni oldini oladi
     e.preventDefault()
     const value = input.value.trim()
     if (value === "") {
@@ -44,6 +43,7 @@ form.addEventListener('submit', (e) => {
     const text = document.createTextNode(value)
     const p = document.createElement('p')
     checkbox.type = 'checkbox'
+    checkbox.classList.add("todo-checkbox")
     icon.classList = 'fa-solid fa-trash icon'
     p.classList = "text"
     icon.addEventListener('click', () => {
